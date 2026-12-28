@@ -4,11 +4,7 @@ import pandas as pd
 import gradio as gr
 from google import genai
 from google.genai import types
-from dotenv import load_dotenv
 import os
-
-
-load_dotenv()
 
 client = genai.Client()
 
